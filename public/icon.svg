@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="112" fill="#1d4ed8"/>
+  <rect x="28" y="28" width="456" height="456" rx="90" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="4"/>
+  <!-- Clean geometric K mark -->
+  <path d="M168 128 H222 V234 L318 128 H384 L274 248 L392 384 H322 L236 284 L222 299 V384 H168 Z" fill="#ffffff"/>
+  <!-- Crisp warm peach dot accent -->
+  <circle cx="366" cy="146" r="18" fill="#fdba74"/>
+</svg>

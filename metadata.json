@@ -1,0 +1,6 @@
+{
+  "name": "Kestrel — Live Web AI Knowledge Engine",
+  "description": "Ask any question and get answers grounded in real-time Google Search, live URL reading, and verifiable web citations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
